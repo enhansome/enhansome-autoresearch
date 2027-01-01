@@ -16,10 +16,10 @@
             "language": "TeX",
             "license": "MIT",
             "last_commit": "2026-10-11T02:56:34Z",
-            "open_issues": 28,
+            "open_issues": 41,
             "owner": "Orchestra-Research",
             "repo": "AI-Research-SKILLs",
-            "stars": 14976,
+            "stars": 15575,
             "topics": [
               "ai",
               "ai-research",
@@ -51,11 +51,11 @@
             "id": 1179229480,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-12-01T16:12:59Z",
-            "open_issues": 16,
+            "last_commit": "2026-12-04T11:04:56Z",
+            "open_issues": 24,
             "owner": "davebcn87",
             "repo": "pi-autoresearch",
-            "stars": 8495,
+            "stars": 8615,
             "topics": []
           },
           "first_seen": "2026-08-28T22:56:01.241Z"
@@ -72,11 +72,11 @@
             "id": 1032419366,
             "language": "Jupyter Notebook",
             "license": "MIT",
-            "last_commit": "2026-11-30T12:46:17Z",
-            "open_issues": 189,
+            "last_commit": "2027-01-01T13:28:48Z",
+            "open_issues": 226,
             "owner": "gepa-ai",
             "repo": "gepa",
-            "stars": 7674,
+            "stars": 8079,
             "topics": [
               "agent-skills",
               "coding-agent",
@@ -112,11 +112,11 @@
             "id": 1180917769,
             "language": "Shell",
             "license": "MIT",
-            "last_commit": "2026-12-01T09:22:44Z",
+            "last_commit": "2026-12-30T11:31:59Z",
             "open_issues": 0,
             "owner": "uditgoenka",
             "repo": "autoresearch",
-            "stars": 6896,
+            "stars": 7029,
             "topics": [
               "ai",
               "autonomous-agent",
@@ -144,10 +144,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-05-09T07:25:56Z",
-            "open_issues": 33,
+            "open_issues": 35,
             "owner": "HKUDS",
             "repo": "ClawTeam",
-            "stars": 5554,
+            "stars": 5573,
             "topics": []
           },
           "first_seen": "2026-08-28T22:56:01.241Z"
@@ -168,7 +168,7 @@
             "open_issues": 1,
             "owner": "leo-lilinxiao",
             "repo": "codex-autoresearch",
-            "stars": 3312,
+            "stars": 3444,
             "topics": [
               "automation",
               "autonomous-agent",
@@ -200,7 +200,7 @@
             "open_issues": 11,
             "owner": "ShengranHu",
             "repo": "ADAS",
-            "stars": 1673,
+            "stars": 1678,
             "topics": []
           },
           "first_seen": "2026-08-28T22:56:01.241Z"
@@ -218,10 +218,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-11-21T21:59:39Z",
-            "open_issues": 3,
+            "open_issues": 4,
             "owner": "WecoAI",
             "repo": "aideml",
-            "stars": 1641,
+            "stars": 1675,
             "topics": [
               "ai",
               "ai-agents",
@@ -239,6 +239,27 @@
         },
         {
           "node_type": "item",
+          "title": "sentient-agi/EvoSkill",
+          "description": "Automated skill discovery for coding agents: evolves reusable skills and prompts from failed trajectories against benchmarks, with support for Claude Code, Codex CLI, OpenCode, OpenHands, and Goose.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "EvoSkill — An open-source framework that automatically discovers and synthesizes reusable agent skills from failed trajectories to improve coding agent performance.",
+            "homepage": null,
+            "id": 1172896941,
+            "language": "Python",
+            "license": "Apache-2.0",
+            "last_commit": "2026-10-26T06:18:30Z",
+            "open_issues": 23,
+            "owner": "sentient-agi",
+            "repo": "EvoSkill",
+            "stars": 1416,
+            "topics": []
+          },
+          "first_seen": "2026-08-28T22:56:01.241Z"
+        },
+        {
+          "node_type": "item",
           "title": "greyhaven-ai/autocontext",
           "description": "Closed-loop control plane for repeated agent improvement, with evaluation, persistent knowledge, staged validation, and optional distillation into cheaper local runtimes.",
           "children": [],
@@ -249,11 +270,11 @@
             "id": 1155776799,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-02T00:41:31Z",
+            "last_commit": "2026-12-30T00:34:50Z",
             "open_issues": 8,
             "owner": "greyhaven-ai",
             "repo": "autocontext",
-            "stars": 1333,
+            "stars": 1361,
             "topics": [
               "agents",
               "ai",
@@ -274,27 +295,6 @@
         },
         {
           "node_type": "item",
-          "title": "sentient-agi/EvoSkill",
-          "description": "Automated skill discovery for coding agents: evolves reusable skills and prompts from failed trajectories against benchmarks, with support for Claude Code, Codex CLI, OpenCode, OpenHands, and Goose.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "EvoSkill — An open-source framework that automatically discovers and synthesizes reusable agent skills from failed trajectories to improve coding agent performance.",
-            "homepage": null,
-            "id": 1172896941,
-            "language": "Python",
-            "license": "Apache-2.0",
-            "last_commit": "2026-10-26T06:18:30Z",
-            "open_issues": 22,
-            "owner": "sentient-agi",
-            "repo": "EvoSkill",
-            "stars": 1325,
-            "topics": []
-          },
-          "first_seen": "2026-08-28T22:56:01.241Z"
-        },
-        {
-          "node_type": "item",
           "title": "peterskoett/self-improving-agent",
           "description": "Alternative self-improving agent architecture with reflection and meta-learning cycles.",
           "children": [],
@@ -309,7 +309,7 @@
             "open_issues": 1,
             "owner": "pskoett",
             "repo": "self-improving-agent",
-            "stars": 796,
+            "stars": 808,
             "topics": [
               "agent",
               "agent-skills",
@@ -356,10 +356,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-02-07T21:30:42Z",
-            "open_issues": 6,
+            "open_issues": 7,
             "owner": "metauto-ai",
             "repo": "HGM",
-            "stars": 454,
+            "stars": 458,
             "topics": [
               "coding-agents",
               "goedel-machine",
@@ -384,7 +384,7 @@
             "open_issues": 3,
             "owner": "MaximeRobeyns",
             "repo": "self_improving_coding_agent",
-            "stars": 428,
+            "stars": 437,
             "topics": []
           },
           "first_seen": "2026-08-28T22:56:01.241Z"
@@ -405,7 +405,7 @@
             "open_issues": 0,
             "owner": "drivelineresearch",
             "repo": "autoresearch-claude-code",
-            "stars": 352,
+            "stars": 353,
             "topics": []
           },
           "first_seen": "2026-08-28T22:56:01.241Z"
@@ -426,7 +426,7 @@
             "open_issues": 3,
             "owner": "kayba-ai",
             "repo": "recursive-improve",
-            "stars": 309,
+            "stars": 317,
             "topics": [
               "agent-learning",
               "agents",
@@ -455,7 +455,7 @@
             "open_issues": 0,
             "owner": "jmilinovich",
             "repo": "goal-md",
-            "stars": 166,
+            "stars": 167,
             "topics": []
           },
           "first_seen": "2026-08-28T22:56:01.241Z"
@@ -493,11 +493,11 @@
             "id": 1232710515,
             "language": "TypeScript",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-28T19:46:33Z",
-            "open_issues": 68,
+            "last_commit": "2026-12-23T15:48:01Z",
+            "open_issues": 70,
             "owner": "Necmttn",
             "repo": "ax",
-            "stars": 124,
+            "stars": 126,
             "topics": [
               "agent-memory",
               "agent-observability",
@@ -511,38 +511,6 @@
               "llm-observability",
               "surrealdb",
               "typescript"
-            ]
-          },
-          "first_seen": "2026-08-28T22:56:01.241Z"
-        },
-        {
-          "node_type": "item",
-          "title": "SeeleAI/Thoth",
-          "description": "Dashboard-first Claude Code and Codex runtime for autoresearch, with durable runs, locked work items, visible ledgers, and reviewable verdicts.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "🐦 Thoth — Dashboard-First Orchestration Runtime for Autoresearch",
-            "homepage": null,
-            "id": 1219710688,
-            "language": "Python",
-            "license": "MIT",
-            "last_commit": "2026-08-09T18:25:14Z",
-            "open_issues": 1,
-            "owner": "SeeleAI",
-            "repo": "Thoth",
-            "stars": 51,
-            "topics": [
-              "agent",
-              "autoresearch",
-              "claude-code",
-              "codex",
-              "dashboard",
-              "harness",
-              "orchestration",
-              "plugin",
-              "skills",
-              "vibe-coding"
             ]
           },
           "first_seen": "2026-08-28T22:56:01.241Z"
@@ -563,7 +531,7 @@
             "open_issues": 0,
             "owner": "supratikpm",
             "repo": "gemini-autoresearch",
-            "stars": 47,
+            "stars": 53,
             "topics": [
               "ai-agent",
               "autonomous-agent",
@@ -572,6 +540,38 @@
               "gemini-cli",
               "karpathy",
               "skill"
+            ]
+          },
+          "first_seen": "2026-08-28T22:56:01.241Z"
+        },
+        {
+          "node_type": "item",
+          "title": "SeeleAI/Thoth",
+          "description": "Dashboard-first Claude Code and Codex runtime for autoresearch, with durable runs, locked work items, visible ledgers, and reviewable verdicts.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "🐦 Thoth — Dashboard-First Orchestration Runtime for Autoresearch",
+            "homepage": null,
+            "id": 1219710688,
+            "language": "Python",
+            "license": "MIT",
+            "last_commit": "2026-08-09T18:25:14Z",
+            "open_issues": 1,
+            "owner": "SeeleAI",
+            "repo": "Thoth",
+            "stars": 52,
+            "topics": [
+              "agent",
+              "autoresearch",
+              "claude-code",
+              "codex",
+              "dashboard",
+              "harness",
+              "orchestration",
+              "plugin",
+              "skills",
+              "vibe-coding"
             ]
           },
           "first_seen": "2026-08-28T22:56:01.241Z"
@@ -588,11 +588,11 @@
             "id": 1366162507,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-18T12:19:43Z",
+            "last_commit": "2026-12-30T01:09:43Z",
             "open_issues": 0,
             "owner": "xieyulai",
             "repo": "steer",
-            "stars": 29,
+            "stars": 31,
             "topics": [
               "agents",
               "ai-for-research",
@@ -625,7 +625,7 @@
             "open_issues": 0,
             "owner": "MrTsepa",
             "repo": "autoevolve",
-            "stars": 22,
+            "stars": 24,
             "topics": [
               "agent-evals",
               "ai-agents",
@@ -657,7 +657,7 @@
             "open_issues": 0,
             "owner": "vukrosic",
             "repo": "auto-research",
-            "stars": 19,
+            "stars": 21,
             "topics": []
           },
           "first_seen": "2026-08-28T22:56:01.241Z"
@@ -748,11 +748,11 @@
             "id": 1177608268,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-12-02T05:04:44Z",
-            "open_issues": 74,
+            "last_commit": "2026-12-30T08:55:21Z",
+            "open_issues": 90,
             "owner": "wanshuiyin",
             "repo": "Auto-claude-code-research-in-sleep",
-            "stars": 20297,
+            "stars": 21610,
             "topics": [
               "ai-research",
               "ai-tools",
@@ -790,11 +790,11 @@
             "id": 841376583,
             "language": "Jupyter Notebook",
             "license": "NOASSERTION",
-            "last_commit": "2025-12-19T07:46:21Z",
-            "open_issues": 125,
+            "last_commit": "2026-12-09T09:56:06Z",
+            "open_issues": 127,
             "owner": "SakanaAI",
             "repo": "AI-Scientist",
-            "stars": 15066,
+            "stars": 15202,
             "topics": []
           },
           "first_seen": "2026-08-28T22:56:01.241Z"
@@ -812,10 +812,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-08-19T03:35:13Z",
-            "open_issues": 25,
+            "open_issues": 36,
             "owner": "aiming-lab",
             "repo": "AutoResearchClaw",
-            "stars": 15037,
+            "stars": 15153,
             "topics": [
               "autonomous-research",
               "citation-verification",
@@ -842,12 +842,35 @@
             "id": 962431643,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2025-12-19T07:46:32Z",
-            "open_issues": 80,
+            "last_commit": "2026-12-09T09:56:11Z",
+            "open_issues": 84,
             "owner": "SakanaAI",
             "repo": "AI-Scientist-v2",
-            "stars": 7576,
+            "stars": 7684,
             "topics": []
+          },
+          "first_seen": "2026-08-28T22:56:01.241Z"
+        },
+        {
+          "node_type": "item",
+          "title": "HKUDS/AI-Researcher",
+          "description": "NeurIPS 2025 paper. Full end-to-end research automation: hypothesis → experiments → manuscript → peer review. Production version at novix.science.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "[NeurIPS2025] \"AI-Researcher: Autonomous Scientific Innovation\" -- A production-ready version: https://novix.science/chat",
+            "homepage": "https://arxiv.org/abs/2505.18705",
+            "id": 946632749,
+            "language": "Python",
+            "license": "MIT",
+            "last_commit": "2027-01-01T04:23:30Z",
+            "open_issues": 13,
+            "owner": "HKUDS",
+            "repo": "AI-Researcher",
+            "stars": 5988,
+            "topics": [
+              "ai-researcher"
+            ]
           },
           "first_seen": "2026-08-28T22:56:01.241Z"
         },
@@ -867,31 +890,8 @@
             "open_issues": 75,
             "owner": "SamuelSchmidgall",
             "repo": "AgentLaboratory",
-            "stars": 5961,
+            "stars": 5984,
             "topics": []
-          },
-          "first_seen": "2026-08-28T22:56:01.241Z"
-        },
-        {
-          "node_type": "item",
-          "title": "HKUDS/AI-Researcher",
-          "description": "NeurIPS 2025 paper. Full end-to-end research automation: hypothesis → experiments → manuscript → peer review. Production version at novix.science.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "[NeurIPS2025] \"AI-Researcher: Autonomous Scientific Innovation\" -- A production-ready version: https://novix.science/chat",
-            "homepage": "https://arxiv.org/abs/2505.18705",
-            "id": 946632749,
-            "language": "Python",
-            "license": null,
-            "last_commit": "2026-11-23T09:44:54Z",
-            "open_issues": 53,
-            "owner": "HKUDS",
-            "repo": "AI-Researcher",
-            "stars": 5922,
-            "topics": [
-              "ai-researcher"
-            ]
           },
           "first_seen": "2026-08-28T22:56:01.241Z"
         },
@@ -911,7 +911,7 @@
             "open_issues": 24,
             "owner": "hyperspaceai",
             "repo": "agi",
-            "stars": 2096,
+            "stars": 2104,
             "topics": [
               "agi",
               "ai-agents",
@@ -936,17 +936,25 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "Karpathy's LLM-Wiki vision, fully realized — wiki-centric full-lifecycle AI research platform powered by Claude Code",
-            "homepage": null,
+            "description": "AutoSci: Your Personal Research Agent — an AI partner that remembers all of your research. (https://autosci.pkudair.site | arXiv:2605.31468)",
+            "homepage": "https://autosci.pkudair.site",
             "id": 1206036567,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-22T14:23:26Z",
-            "open_issues": 4,
+            "last_commit": "2026-12-14T09:03:29Z",
+            "open_issues": 3,
             "owner": "PKU-DAIR",
             "repo": "AutoSci",
-            "stars": 1745,
-            "topics": []
+            "stars": 1758,
+            "topics": [
+              "ai-for-science",
+              "latex",
+              "llm-agent",
+              "paper-writing",
+              "pku-dair",
+              "research-agent",
+              "scientific-research"
+            ]
           },
           "first_seen": "2026-08-28T22:56:01.241Z"
         },
@@ -963,10 +971,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-10-09T06:06:51Z",
-            "open_issues": 8,
+            "open_issues": 11,
             "owner": "OpenRaiser",
             "repo": "NanoResearch",
-            "stars": 1342,
+            "stars": 1284,
             "topics": [
               "agent-skills",
               "agents",
@@ -987,37 +995,6 @@
         },
         {
           "node_type": "item",
-          "title": "OpenLAIR/dr-claw",
-          "description": "Open-source research workspace with sequential idea-to-paper pipelines and integrated autoresearch tool packs.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "A Super AI Lab with massive AI Doctors as Assistants. Best IDE for Research via AI Power. ",
-            "homepage": "https://openlair.github.io/dr-claw/",
-            "id": 1167250414,
-            "language": "JavaScript",
-            "license": "NOASSERTION",
-            "last_commit": "2026-11-11T02:31:44Z",
-            "open_issues": 18,
-            "owner": "OpenLAIR",
-            "repo": "dr-claw",
-            "stars": 1208,
-            "topics": [
-              "ai-agents",
-              "ai-scientist",
-              "auto-research",
-              "claude-code",
-              "claude-science-desktop-alternative",
-              "claude-science-free",
-              "literature-review",
-              "paper-writing",
-              "research-assistant"
-            ]
-          },
-          "first_seen": "2026-09-21T18:32:02.989Z"
-        },
-        {
-          "node_type": "item",
           "title": "Human-Agent-Society/CORAL",
           "description": "CORAL: Autonomous multi-agent evolution for open-ended discovery (arXiv:2604.01658). Long-running agents with shared persistent memory, asynchronous execution, and heartbeat-based interventions; SOTA on 10 math/algorithmic/systems tasks.",
           "children": [],
@@ -1029,10 +1006,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-10-19T05:19:16Z",
-            "open_issues": 32,
+            "open_issues": 38,
             "owner": "Human-Agent-Society",
             "repo": "CORAL",
-            "stars": 1163,
+            "stars": 1232,
             "topics": [
               "agent-framework",
               "agent-orchestration",
@@ -1057,6 +1034,37 @@
             ]
           },
           "first_seen": "2026-08-28T22:56:01.241Z"
+        },
+        {
+          "node_type": "item",
+          "title": "OpenLAIR/dr-claw",
+          "description": "Open-source research workspace with sequential idea-to-paper pipelines and integrated autoresearch tool packs.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "A Super AI Lab with massive AI Doctors as Assistants. Best IDE for Research via AI Power. ",
+            "homepage": "https://openlair.github.io/dr-claw/",
+            "id": 1167250414,
+            "language": "JavaScript",
+            "license": "NOASSERTION",
+            "last_commit": "2026-12-09T13:09:16Z",
+            "open_issues": 18,
+            "owner": "OpenLAIR",
+            "repo": "dr-claw",
+            "stars": 1219,
+            "topics": [
+              "ai-agents",
+              "ai-scientist",
+              "auto-research",
+              "claude-code",
+              "claude-science-desktop-alternative",
+              "claude-science-free",
+              "literature-review",
+              "paper-writing",
+              "research-assistant"
+            ]
+          },
+          "first_seen": "2026-09-21T18:32:02.989Z"
         },
         {
           "node_type": "item",
@@ -1095,7 +1103,7 @@
             "open_issues": 1,
             "owner": "Sibyl-Research-Team",
             "repo": "AutoResearch-SibylSystem",
-            "stars": 291,
+            "stars": 296,
             "topics": [
               "ai-agent",
               "ai-for-science",
@@ -1137,7 +1145,7 @@
             "open_issues": 0,
             "owner": "AweAI-Team",
             "repo": "AiScientist",
-            "stars": 149,
+            "stars": 151,
             "topics": []
           },
           "first_seen": "2026-08-28T22:56:01.241Z"
@@ -1158,7 +1166,7 @@
             "open_issues": 2,
             "owner": "PouriaRouzrokh",
             "repo": "LatteReview",
-            "stars": 128,
+            "stars": 129,
             "topics": [
               "ai",
               "deep-learning",
@@ -1188,7 +1196,7 @@
             "open_issues": 5,
             "owner": "JinheonBaek",
             "repo": "ResearchAgent",
-            "stars": 79,
+            "stars": 81,
             "topics": [
               "researchagent"
             ]
@@ -1232,7 +1240,7 @@
             "open_issues": 1,
             "owner": "du-nlp-lab",
             "repo": "MLR-Copilot",
-            "stars": 72,
+            "stars": 73,
             "topics": []
           },
           "first_seen": "2026-08-28T22:56:01.241Z"
@@ -1253,7 +1261,7 @@
             "open_issues": 2,
             "owner": "AutoResearch-Factory",
             "repo": "Agon",
-            "stars": 57,
+            "stars": 60,
             "topics": [
               "agent-orchestration",
               "agentic-ai",
@@ -1357,7 +1365,7 @@
             "open_issues": 0,
             "owner": "openags",
             "repo": "auto-researcher",
-            "stars": 11,
+            "stars": 12,
             "topics": [
               "ai-scientist",
               "artificial-intelligence",
@@ -1417,10 +1425,10 @@
             "language": "Python",
             "license": null,
             "last_commit": "2026-03-26T00:07:37Z",
-            "open_issues": 193,
+            "open_issues": 199,
             "owner": "karpathy",
             "repo": "autoresearch",
-            "stars": 100932,
+            "stars": 103791,
             "topics": []
           },
           "first_seen": "2026-08-28T22:56:01.241Z"
@@ -1441,7 +1449,7 @@
             "open_issues": 9,
             "owner": "miolini",
             "repo": "autoresearch-macos",
-            "stars": 2430,
+            "stars": 2440,
             "topics": []
           },
           "first_seen": "2026-08-28T22:56:01.241Z"
@@ -1462,7 +1470,7 @@
             "open_issues": 17,
             "owner": "trevin-creator",
             "repo": "autoresearch-mlx",
-            "stars": 1895,
+            "stars": 1928,
             "topics": []
           },
           "first_seen": "2026-08-28T22:56:01.241Z"
@@ -1483,7 +1491,7 @@
             "open_issues": 5,
             "owner": "jsegov",
             "repo": "autoresearch-win-rtx",
-            "stars": 762,
+            "stars": 772,
             "topics": []
           },
           "first_seen": "2026-08-28T22:56:01.241Z"
@@ -1494,7 +1502,7 @@
           "description": "OpenClaw port of pi-autoresearch; autonomous experiment loop for any optimization target with statistical confidence scoring.",
           "children": [],
           "repo_info": {
-            "archived": false,
+            "archived": true,
             "description": "Autonomous experiment loop plugin for OpenClaw",
             "homepage": null,
             "id": 1180433652,
@@ -1525,7 +1533,7 @@
             "open_issues": 1,
             "owner": "iii-experimental",
             "repo": "n-autoresearch",
-            "stars": 103,
+            "stars": 106,
             "topics": []
           },
           "first_seen": "2026-08-28T22:56:01.241Z"
@@ -1542,11 +1550,11 @@
             "id": 1181268512,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-15T18:13:34Z",
+            "last_commit": "2026-12-20T18:59:06Z",
             "open_issues": 5,
             "owner": "lucasgelfond",
             "repo": "autoresearch-webgpu",
-            "stars": 73,
+            "stars": 74,
             "topics": []
           },
           "first_seen": "2026-08-28T22:56:01.241Z"
@@ -1615,36 +1623,8 @@
             "open_issues": 3,
             "owner": "chrisworsey55",
             "repo": "atlas-gic",
-            "stars": 2471,
+            "stars": 2476,
             "topics": []
-          },
-          "first_seen": "2026-08-28T22:56:01.241Z"
-        },
-        {
-          "node_type": "item",
-          "title": "RightNow-AI/autokernel",
-          "description": "Applies the autoresearch loop to GPU kernel optimization: profile bottlenecks, edit one kernel, benchmark, keep or revert, repeat.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Autoresearch for GPU kernels. Give it any PyTorch model, go to sleep, wake up to optimized Triton kernels.",
-            "homepage": "https://www.rightnowai.co/forge",
-            "id": 1178353904,
-            "language": "Python",
-            "license": "MIT",
-            "last_commit": "2026-11-18T03:09:02Z",
-            "open_issues": 26,
-            "owner": "RightNow-AI",
-            "repo": "autokernel",
-            "stars": 1646,
-            "topics": [
-              "autoresearch",
-              "cuda",
-              "gpu",
-              "kernel-optimization",
-              "pytorch",
-              "triton"
-            ]
           },
           "first_seen": "2026-08-28T22:56:01.241Z"
         },
@@ -1658,14 +1638,42 @@
             "description": "Structured prompts, vault templates, and archive guides for AI-assisted genealogy research. Built for Claude Code.",
             "homepage": null,
             "id": 1185560597,
-            "language": "Ruby",
+            "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-06-30T03:46:55Z",
-            "open_issues": 1,
+            "last_commit": "2026-12-29T01:28:38Z",
+            "open_issues": 10,
             "owner": "mattprusak",
             "repo": "autoresearch-genealogy",
-            "stars": 1201,
+            "stars": 1776,
             "topics": []
+          },
+          "first_seen": "2026-08-28T22:56:01.241Z"
+        },
+        {
+          "node_type": "item",
+          "title": "RightNow-AI/autokernel",
+          "description": "Applies the autoresearch loop to GPU kernel optimization: profile bottlenecks, edit one kernel, benchmark, keep or revert, repeat.",
+          "children": [],
+          "repo_info": {
+            "archived": true,
+            "description": "Autoresearch for GPU kernels. Give it any PyTorch model, go to sleep, wake up to optimized Triton kernels.",
+            "homepage": "https://www.rightnowai.co/forge",
+            "id": 1178353904,
+            "language": "Python",
+            "license": "MIT",
+            "last_commit": "2026-12-22T07:25:06Z",
+            "open_issues": 26,
+            "owner": "RightNow-AI",
+            "repo": "autokernel",
+            "stars": 1649,
+            "topics": [
+              "autoresearch",
+              "cuda",
+              "gpu",
+              "kernel-optimization",
+              "pytorch",
+              "triton"
+            ]
           },
           "first_seen": "2026-08-28T22:56:01.241Z"
         },
@@ -1685,7 +1693,7 @@
             "open_issues": 3,
             "owner": "ArchishmanSengupta",
             "repo": "autovoiceevals",
-            "stars": 157,
+            "stars": 158,
             "topics": [
               "autoresearch",
               "claude",
@@ -1709,11 +1717,11 @@
             "id": 1267799183,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-09-13T02:43:49Z",
+            "last_commit": "2026-12-30T22:57:07Z",
             "open_issues": 0,
             "owner": "ElliotXie",
             "repo": "autozyme",
-            "stars": 81,
+            "stars": 85,
             "topics": [
               "acceleration",
               "agentic-ai",
@@ -1752,7 +1760,7 @@
             "open_issues": 0,
             "owner": "vlasenkoalexey",
             "repo": "tpu_performance_autoresearch_wiki",
-            "stars": 60,
+            "stars": 62,
             "topics": [
               "autoresearch",
               "jax",
@@ -1813,7 +1821,7 @@
             "open_issues": 0,
             "owner": "Agent-Analytics",
             "repo": "autoresearch-growth",
-            "stars": 3,
+            "stars": 4,
             "topics": []
           },
           "first_seen": "2026-11-29T21:11:01.304Z"
@@ -1865,10 +1873,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-02-08T17:01:05Z",
-            "open_issues": 81,
+            "open_issues": 83,
             "owner": "THUDM",
             "repo": "AgentBench",
-            "stars": 3838,
+            "stars": 3873,
             "topics": [
               "chatgpt",
               "gpt-4",
@@ -1890,11 +1898,11 @@
             "id": 869660918,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-04-24T17:33:44Z",
-            "open_issues": 20,
+            "last_commit": "2026-12-22T19:22:42Z",
+            "open_issues": 50,
             "owner": "openai",
             "repo": "mle-bench",
-            "stars": 1810,
+            "stars": 1832,
             "topics": []
           },
           "first_seen": "2026-08-28T22:56:01.241Z"
@@ -1915,7 +1923,7 @@
             "open_issues": 7,
             "owner": "snap-stanford",
             "repo": "MLAgentBench",
-            "stars": 361,
+            "stars": 362,
             "topics": []
           },
           "first_seen": "2026-08-28T22:56:01.241Z"
@@ -1936,7 +1944,7 @@
             "open_issues": 0,
             "owner": "gersteinlab",
             "repo": "ML-Bench",
-            "stars": 317,
+            "stars": 319,
             "topics": [
               "code-generation",
               "gpt-4",
@@ -1961,7 +1969,7 @@
             "open_issues": 1,
             "owner": "chchenhui",
             "repo": "mlrbench",
-            "stars": 38,
+            "stars": 39,
             "topics": []
           },
           "first_seen": "2026-08-28T22:56:01.241Z"
@@ -1984,11 +1992,11 @@
             "id": 15435,
             "language": "Ruby",
             "license": "MIT",
-            "last_commit": "2026-11-17T19:38:46Z",
-            "open_issues": 451,
+            "last_commit": "2026-12-23T22:12:35Z",
+            "open_issues": 462,
             "owner": "Shopify",
             "repo": "liquid",
-            "stars": 11925,
+            "stars": 11993,
             "topics": []
           },
           "first_seen": "2026-08-28T22:56:01.241Z"
@@ -2028,15 +2036,15 @@
           "repo_info": {
             "archived": false,
             "description": "A curated collection of AI agent research papers released in 2026, covering agent engineering, memory, evaluation, workflows, and autonomous systems.",
-            "homepage": "https://starterkit.getdesign.md/",
+            "homepage": "https://getdesign.md/design-md-pro",
             "id": 1154407752,
             "language": null,
             "license": "MIT",
-            "last_commit": "2026-11-29T11:46:45Z",
-            "open_issues": 1,
+            "last_commit": "2026-12-31T11:38:10Z",
+            "open_issues": 3,
             "owner": "VoltAgent",
             "repo": "awesome-ai-agent-papers",
-            "stars": 1927,
+            "stars": 1963,
             "topics": [
               "ai-agents",
               "awesome",
@@ -2066,7 +2074,7 @@
             "open_issues": 1,
             "owner": "masamasa59",
             "repo": "ai-agent-papers",
-            "stars": 1743,
+            "stars": 1759,
             "topics": [
               "agents",
               "llm",
@@ -2094,7 +2102,7 @@
             "open_issues": 2,
             "owner": "tmgthb",
             "repo": "Autonomous-Agents",
-            "stars": 1391,
+            "stars": 1401,
             "topics": [
               "agent",
               "agent-context",
@@ -2132,11 +2140,11 @@
             "id": 1188845498,
             "language": null,
             "license": "CC0-1.0",
-            "last_commit": "2026-11-21T21:55:34Z",
-            "open_issues": 0,
+            "last_commit": "2026-12-28T11:37:37Z",
+            "open_issues": 8,
             "owner": "WecoAI",
             "repo": "awesome-autoresearch",
-            "stars": 1080,
+            "stars": 1087,
             "topics": [
               "ai-agents",
               "ai-research",
@@ -2167,10 +2175,10 @@
             "language": null,
             "license": null,
             "last_commit": "2025-09-18T18:48:52Z",
-            "open_issues": 10,
+            "open_issues": 11,
             "owner": "WuizaKaseiyo",
             "repo": "awesome-deep-research-agent",
-            "stars": 639,
+            "stars": 640,
             "topics": []
           },
           "first_seen": "2026-08-28T22:56:01.241Z"
@@ -2188,10 +2196,10 @@
             "language": null,
             "license": "MIT",
             "last_commit": "2026-07-03T14:51:48Z",
-            "open_issues": 3,
+            "open_issues": 4,
             "owner": "HKUST-KnowComp",
             "repo": "Awesome-LLM-Scientific-Discovery",
-            "stars": 448,
+            "stars": 455,
             "topics": []
           },
           "first_seen": "2026-08-28T22:56:01.241Z"
@@ -2208,11 +2216,11 @@
             "id": 944384628,
             "language": null,
             "license": null,
-            "last_commit": "2026-11-16T08:47:27Z",
-            "open_issues": 3,
+            "last_commit": "2026-12-15T07:02:29Z",
+            "open_issues": 5,
             "owner": "YoungDubbyDu",
             "repo": "Awesome-LLM-Agent-Optimization-Papers",
-            "stars": 256,
+            "stars": 259,
             "topics": []
           },
           "first_seen": "2026-08-28T22:56:01.241Z"
@@ -2229,8 +2237,8 @@
             "id": 859617764,
             "language": null,
             "license": "MIT",
-            "last_commit": "2026-11-30T08:38:06Z",
-            "open_issues": 0,
+            "last_commit": "2026-12-28T08:53:08Z",
+            "open_issues": 4,
             "owner": "openags",
             "repo": "Awesome-AI-Scientist-Papers",
             "stars": 182,
@@ -2247,7 +2255,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T11:37:36.792Z",
+    "last_updated": "2027-01-01T19:33:06.106Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of autonomous improvement loops, research agents, and autoresearch-style systems inspired by Karpathy's autoresearch.",
@@ -2256,10 +2264,10 @@
       "language": null,
       "license": "NOASSERTION",
       "last_commit": "2026-09-21T07:52:13Z",
-      "open_issues": 12,
+      "open_issues": 15,
       "owner": "webfuse-com",
       "repo": "awesome-autoresearch",
-      "stars": 2611,
+      "stars": 2633,
       "topics": [
         "agentic-systems",
         "ai-agents",
