@@ -19,7 +19,7 @@
             "open_issues": 41,
             "owner": "Orchestra-Research",
             "repo": "AI-Research-SKILLs",
-            "stars": 15575,
+            "stars": 15585,
             "topics": [
               "ai",
               "ai-research",
@@ -55,7 +55,7 @@
             "open_issues": 24,
             "owner": "davebcn87",
             "repo": "pi-autoresearch",
-            "stars": 8615,
+            "stars": 8616,
             "topics": []
           },
           "first_seen": "2026-08-28T22:56:01.241Z"
@@ -73,10 +73,10 @@
             "language": "Jupyter Notebook",
             "license": "MIT",
             "last_commit": "2027-01-01T13:28:48Z",
-            "open_issues": 226,
+            "open_issues": 250,
             "owner": "gepa-ai",
             "repo": "gepa",
-            "stars": 8079,
+            "stars": 8088,
             "topics": [
               "agent-skills",
               "coding-agent",
@@ -116,7 +116,7 @@
             "open_issues": 0,
             "owner": "uditgoenka",
             "repo": "autoresearch",
-            "stars": 7029,
+            "stars": 7034,
             "topics": [
               "ai",
               "autonomous-agent",
@@ -147,7 +147,7 @@
             "open_issues": 35,
             "owner": "HKUDS",
             "repo": "ClawTeam",
-            "stars": 5573,
+            "stars": 5571,
             "topics": []
           },
           "first_seen": "2026-08-28T22:56:01.241Z"
@@ -168,7 +168,7 @@
             "open_issues": 1,
             "owner": "leo-lilinxiao",
             "repo": "codex-autoresearch",
-            "stars": 3444,
+            "stars": 3446,
             "topics": [
               "automation",
               "autonomous-agent",
@@ -309,7 +309,7 @@
             "open_issues": 1,
             "owner": "pskoett",
             "repo": "self-improving-agent",
-            "stars": 808,
+            "stars": 809,
             "topics": [
               "agent",
               "agent-skills",
@@ -384,7 +384,7 @@
             "open_issues": 3,
             "owner": "MaximeRobeyns",
             "repo": "self_improving_coding_agent",
-            "stars": 437,
+            "stars": 438,
             "topics": []
           },
           "first_seen": "2026-08-28T22:56:01.241Z"
@@ -426,7 +426,7 @@
             "open_issues": 3,
             "owner": "kayba-ai",
             "repo": "recursive-improve",
-            "stars": 317,
+            "stars": 318,
             "topics": [
               "agent-learning",
               "agents",
@@ -625,7 +625,7 @@
             "open_issues": 0,
             "owner": "MrTsepa",
             "repo": "autoevolve",
-            "stars": 24,
+            "stars": 25,
             "topics": [
               "agent-evals",
               "ai-agents",
@@ -749,10 +749,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-12-30T08:55:21Z",
-            "open_issues": 90,
+            "open_issues": 92,
             "owner": "wanshuiyin",
             "repo": "Auto-claude-code-research-in-sleep",
-            "stars": 21610,
+            "stars": 21634,
             "topics": [
               "ai-research",
               "ai-tools",
@@ -794,7 +794,7 @@
             "open_issues": 127,
             "owner": "SakanaAI",
             "repo": "AI-Scientist",
-            "stars": 15202,
+            "stars": 15203,
             "topics": []
           },
           "first_seen": "2026-08-28T22:56:01.241Z"
@@ -812,10 +812,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-08-19T03:35:13Z",
-            "open_issues": 36,
+            "open_issues": 37,
             "owner": "aiming-lab",
             "repo": "AutoResearchClaw",
-            "stars": 15153,
+            "stars": 15157,
             "topics": [
               "autonomous-research",
               "citation-verification",
@@ -846,7 +846,7 @@
             "open_issues": 84,
             "owner": "SakanaAI",
             "repo": "AI-Scientist-v2",
-            "stars": 7684,
+            "stars": 7686,
             "topics": []
           },
           "first_seen": "2026-08-28T22:56:01.241Z"
@@ -863,11 +863,11 @@
             "id": 946632749,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2027-01-01T04:23:30Z",
+            "last_commit": "2027-01-02T02:32:43Z",
             "open_issues": 13,
             "owner": "HKUDS",
             "repo": "AI-Researcher",
-            "stars": 5988,
+            "stars": 5993,
             "topics": [
               "ai-researcher"
             ]
@@ -890,7 +890,7 @@
             "open_issues": 75,
             "owner": "SamuelSchmidgall",
             "repo": "AgentLaboratory",
-            "stars": 5984,
+            "stars": 5983,
             "topics": []
           },
           "first_seen": "2026-08-28T22:56:01.241Z"
@@ -1009,7 +1009,7 @@
             "open_issues": 38,
             "owner": "Human-Agent-Society",
             "repo": "CORAL",
-            "stars": 1232,
+            "stars": 1235,
             "topics": [
               "agent-framework",
               "agent-orchestration",
@@ -1051,7 +1051,7 @@
             "open_issues": 18,
             "owner": "OpenLAIR",
             "repo": "dr-claw",
-            "stars": 1219,
+            "stars": 1218,
             "topics": [
               "ai-agents",
               "ai-scientist",
@@ -1365,7 +1365,7 @@
             "open_issues": 0,
             "owner": "openags",
             "repo": "auto-researcher",
-            "stars": 12,
+            "stars": 13,
             "topics": [
               "ai-scientist",
               "artificial-intelligence",
@@ -1428,7 +1428,7 @@
             "open_issues": 199,
             "owner": "karpathy",
             "repo": "autoresearch",
-            "stars": 103791,
+            "stars": 103914,
             "topics": []
           },
           "first_seen": "2026-08-28T22:56:01.241Z"
@@ -1449,7 +1449,7 @@
             "open_issues": 9,
             "owner": "miolini",
             "repo": "autoresearch-macos",
-            "stars": 2440,
+            "stars": 2441,
             "topics": []
           },
           "first_seen": "2026-08-28T22:56:01.241Z"
@@ -1470,7 +1470,7 @@
             "open_issues": 17,
             "owner": "trevin-creator",
             "repo": "autoresearch-mlx",
-            "stars": 1928,
+            "stars": 1930,
             "topics": []
           },
           "first_seen": "2026-08-28T22:56:01.241Z"
@@ -1491,7 +1491,7 @@
             "open_issues": 5,
             "owner": "jsegov",
             "repo": "autoresearch-win-rtx",
-            "stars": 772,
+            "stars": 771,
             "topics": []
           },
           "first_seen": "2026-08-28T22:56:01.241Z"
@@ -1644,7 +1644,7 @@
             "open_issues": 10,
             "owner": "mattprusak",
             "repo": "autoresearch-genealogy",
-            "stars": 1776,
+            "stars": 1785,
             "topics": []
           },
           "first_seen": "2026-08-28T22:56:01.241Z"
@@ -1665,7 +1665,7 @@
             "open_issues": 26,
             "owner": "RightNow-AI",
             "repo": "autokernel",
-            "stars": 1649,
+            "stars": 1650,
             "topics": [
               "autoresearch",
               "cuda",
@@ -1902,7 +1902,7 @@
             "open_issues": 50,
             "owner": "openai",
             "repo": "mle-bench",
-            "stars": 1832,
+            "stars": 1833,
             "topics": []
           },
           "first_seen": "2026-08-28T22:56:01.241Z"
@@ -1996,7 +1996,7 @@
             "open_issues": 462,
             "owner": "Shopify",
             "repo": "liquid",
-            "stars": 11993,
+            "stars": 11996,
             "topics": []
           },
           "first_seen": "2026-08-28T22:56:01.241Z"
@@ -2070,7 +2070,7 @@
             "id": 886448921,
             "language": "Python",
             "license": null,
-            "last_commit": "2026-10-17T01:17:38Z",
+            "last_commit": "2027-01-02T01:35:37Z",
             "open_issues": 1,
             "owner": "masamasa59",
             "repo": "ai-agent-papers",
@@ -2141,10 +2141,10 @@
             "language": null,
             "license": "CC0-1.0",
             "last_commit": "2026-12-28T11:37:37Z",
-            "open_issues": 8,
+            "open_issues": 9,
             "owner": "WecoAI",
             "repo": "awesome-autoresearch",
-            "stars": 1087,
+            "stars": 1088,
             "topics": [
               "ai-agents",
               "ai-research",
@@ -2255,7 +2255,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2027-01-01T19:33:06.106Z",
+    "last_updated": "2027-01-02T17:58:05.191Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of autonomous improvement loops, research agents, and autoresearch-style systems inspired by Karpathy's autoresearch.",
@@ -2264,10 +2264,10 @@
       "language": null,
       "license": "NOASSERTION",
       "last_commit": "2026-09-21T07:52:13Z",
-      "open_issues": 15,
+      "open_issues": 16,
       "owner": "webfuse-com",
       "repo": "awesome-autoresearch",
-      "stars": 2633,
+      "stars": 2636,
       "topics": [
         "agentic-systems",
         "ai-agents",
